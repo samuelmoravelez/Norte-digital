@@ -1,0 +1,11 @@
+node_modules/
+dist/
+Frontend/node_modules/
+Frontend/dist/
+Frontend/.env
+Backend/.env
+Backend/.venv/
+Backend/**/__pycache__/
+Backend/*.db
+*.pyc
+.DS_Store
