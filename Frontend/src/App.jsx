@@ -10,6 +10,7 @@ import Contacto from './pages/Contacto/Contacto'
 import Cuenta from './pages/Cuenta/Cuenta'
 import Index from './pages/Index/Index'
 import Nosotros from './pages/Nosotros/Nosotros'
+import Servicios from './pages/Servicios/Servicios'
 import Dashboard from './pages/admin/Dashboard'
 import ModulePage from './pages/admin/ModulePage'
 
@@ -30,6 +31,7 @@ export default function App() {
         <Route path="/" element={<Index />} />
         <Route path="/nosotros" element={<Nosotros />} />
         <Route path="/contacto" element={<Contacto />} />
+        <Route path="/servicios" element={<Servicios />} />
         <Route path="/login" element={<Login />} />
         <Route path="/recuperar" element={<RecoverPassword />} />
         <Route path="/restablecer" element={<ResetPassword />} />

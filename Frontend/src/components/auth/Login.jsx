@@ -112,13 +112,23 @@ export default function Login() {
       </section>
 
       <aside className="rounded-[2rem] bg-navy p-6 text-white sm:p-8">
-        <h2 className="font-display text-2xl font-bold">Cuentas de demostración</h2>
-        <p className="mt-2 text-sm text-sky-100">El backend las crea al iniciar, con contraseñas cifradas.</p>
-        <ul className="mt-4 grid gap-3 text-sm">
-          <li className="rounded-2xl bg-white/10 p-3">Administrador: admin@nortedigital.co · AdminNorte#2026</li>
-          <li className="rounded-2xl bg-white/10 p-3">Empleado: empleado@nortedigital.co · EmpleadoNorte#2026</li>
-          <li className="rounded-2xl bg-white/10 p-3">Cliente: cliente@nortedigital.co · ClienteNorte#2026</li>
+        <h2 className="font-display text-2xl font-bold">Norte Digital</h2>
+        <p className="mt-2 text-sm text-sky-100">Agencia de transformación digital. Diseñamos, desarrollamos y acompañamos tu presencia en línea.</p>
+        <ul className="mt-6 grid gap-3 text-sm text-sky-100">
+          <li className="flex items-start gap-2">
+            <span className="mt-0.5 text-accent">✦</span>
+            Sitios web corporativos y tiendas en línea a medida.
+          </li>
+          <li className="flex items-start gap-2">
+            <span className="mt-0.5 text-accent">✦</span>
+            Identidad de marca y estrategia de contenidos.
+          </li>
+          <li className="flex items-start gap-2">
+            <span className="mt-0.5 text-accent">✦</span>
+            Acompañamiento mensual y soporte continuo.
+          </li>
         </ul>
+        <p className="mt-6 text-xs text-sky-200">¿Aún no tienes cuenta? Regístrate gratis y explora nuestro catálogo de servicios.</p>
       </aside>
 
       {registerOpen ? (
