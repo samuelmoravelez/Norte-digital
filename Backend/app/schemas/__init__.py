@@ -9,6 +9,7 @@ from app.schemas.dto import (
     RestablecerIn,
     RolIn,
     ServicioIn,
+    SolicitudIn,
     UsuarioCreate,
     UsuarioUpdate,
 )
@@ -24,6 +25,7 @@ __all__ = [
     "RestablecerIn",
     "RolIn",
     "ServicioIn",
+    "SolicitudIn",
     "UsuarioCreate",
     "UsuarioUpdate",
 ]

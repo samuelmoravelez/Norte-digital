@@ -106,3 +106,19 @@ class Recuperacion(Base):
     expira_en = Column(DateTime, nullable=False)
     usado = Column(Integer, default=0, nullable=False)
     creado_en = Column(DateTime, default=now_utc, nullable=False)
+
+
+class Solicitud(Base):
+    __tablename__ = "solicitudes"
+
+    id = Column(Integer, primary_key=True)
+    servicio_id = Column(Integer, ForeignKey("servicios.id"), nullable=False)
+    usuario_id = Column(Integer, ForeignKey("usuarios.id"), nullable=True)
+    nombre_contacto = Column(String(80), nullable=False)
+    correo_contacto = Column(String(120), nullable=False)
+    telefono_contacto = Column(String(15), nullable=True)
+    mensaje = Column(Text, nullable=True)
+    estado = Column(String(20), default="pendiente", nullable=False)
+    creado_en = Column(DateTime, default=now_utc, nullable=False)
+    servicio = relationship("Servicio")
+    usuario = relationship("Usuario")

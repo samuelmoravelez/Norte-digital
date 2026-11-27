@@ -5,6 +5,7 @@ from app.models.tables import (
     Recuperacion,
     Rol,
     Servicio,
+    Solicitud,
     Usuario,
     roles_permisos,
 )
@@ -16,6 +17,7 @@ __all__ = [
     "Recuperacion",
     "Rol",
     "Servicio",
+    "Solicitud",
     "Usuario",
     "roles_permisos",
 ]

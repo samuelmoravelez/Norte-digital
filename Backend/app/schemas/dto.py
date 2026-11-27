@@ -80,3 +80,11 @@ class ServicioIn(BaseModel):
 
 class ClienteIn(PersonaIn):
     estado: str = "activo"
+
+
+class SolicitudIn(BaseModel):
+    servicio_id: int
+    nombre_contacto: str
+    correo_contacto: str
+    telefono_contacto: str | None = None
+    mensaje: str | None = None

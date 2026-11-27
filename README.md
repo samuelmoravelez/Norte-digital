@@ -346,6 +346,11 @@ Todos los endpoints se documentan y prueban desde `/docs`.
 | `POST` | `/api/auth/restablecer` | Cambia la contraseña con el token |
 | `GET/POST/PUT/PATCH/DELETE` | `/api/{modulo}` | CRUD de usuarios, roles, permisos, productos, servicios y clientes |
 | `GET` | `/api/panel/resumen` | Conteos del panel según permisos |
+| `GET` | `/api/catalogo/servicios` | Servicios activos — **público, sin token** |
+| `GET` | `/api/catalogo/productos` | Productos activos — **público, sin token** |
+| `POST` | `/api/solicitudes` | Registrar solicitud de servicio (usuario opcional) |
+| `GET` | `/api/solicitudes/mias` | Solicitudes del usuario autenticado |
+| `GET` | `/api/solicitudes` | Todas las solicitudes (Administrador / Empleado) |
 | `GET` | `/api/salud` | Estado del servicio |
 
 ---
@@ -356,10 +361,53 @@ Todos los endpoints se documentan y prueban desde `/docs`.
 | --- | --- |
 | `/` | Inicio (carrusel de proyectos) |
 | `/nosotros` | Quiénes somos |
+| `/servicios` | Catálogo de servicios — solicitud con o sin cuenta |
 | `/contacto` | Formulario y ubicación |
 | `/login` | Inicio de sesión y registro modal |
 | `/recuperar` | Solicitud de recuperación de contraseña |
 | `/restablecer` | Cambio de contraseña con token |
-| `/cuenta` | Área privada del cliente |
+| `/cuenta` | Área privada del cliente (datos + historial de solicitudes) |
 | `/admin` | Panel administrativo (Administrador y Empleado) |
 | `/admin/:module` | Módulos CRUD según permisos |
+
+---
+
+## Enlaces de despliegue
+
+| Recurso | URL |
+| --- | --- |
+| **Frontend** (Vercel) | `https://tu-frontend.vercel.app` |
+| **Backend API** (Render) | `https://tu-backend.onrender.com` |
+| **Swagger UI** | `https://tu-backend.onrender.com/docs` |
+| **Supabase Dashboard** | `https://supabase.com/dashboard` |
+
+> Reemplaza los placeholders con las URLs reales después del despliegue.
+
+---
+
+## Cuentas de acceso / Cuentas de prueba
+
+Estas cuentas son creadas automáticamente por el Backend al arrancar (semilla). Úsalas para verificar los flujos por rol.
+
+| Rol | Correo | Contraseña | Acceso |
+| --- | --- | --- | --- |
+| **Administrador** | admin@nortedigital.co | AdminNorte#2026 | Panel completo: usuarios, roles, permisos, productos, servicios, clientes, solicitudes |
+| **Empleado** | empleado@nortedigital.co | EmpleadoNorte#2026 | Panel parcial: productos, servicios y clientes |
+| **Cliente** | cliente@nortedigital.co | ClienteNorte#2026 | Mi cuenta + historial de solicitudes |
+
+> **Seguridad:** cambia estas contraseñas antes de usar el sistema en producción real.
+
+---
+
+## Comandos de despliegue rápido
+
+Después de hacer cambios, despliega con:
+
+```bash
+git add .
+git commit -m "feat: descripción del cambio"
+git push origin main
+```
+
+- **Vercel** detecta el push y redespliega el Frontend automáticamente.
+- **Render** detecta el push y redespliega el Backend automáticamente.

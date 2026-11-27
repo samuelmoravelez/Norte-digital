@@ -77,3 +77,18 @@ def servicio_out(servicio) -> dict:
         "duracion": servicio.duracion,
         "estado": servicio.estado,
     }
+
+
+def solicitud_out(solicitud) -> dict:
+    return {
+        "id": solicitud.id,
+        "servicio_id": solicitud.servicio_id,
+        "servicio_nombre": solicitud.servicio.nombre if solicitud.servicio else None,
+        "usuario_id": solicitud.usuario_id,
+        "nombre_contacto": solicitud.nombre_contacto,
+        "correo_contacto": solicitud.correo_contacto,
+        "telefono_contacto": solicitud.telefono_contacto,
+        "mensaje": solicitud.mensaje,
+        "estado": solicitud.estado,
+        "creado_en": solicitud.creado_en.isoformat() if solicitud.creado_en else None,
+    }

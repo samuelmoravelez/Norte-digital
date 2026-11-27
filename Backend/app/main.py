@@ -9,6 +9,7 @@ from app.models import tables as _tables  # noqa: F401
 from app.routes.auth import router as auth_router
 from app.routes.negocio import clientes_router, productos_router, servicios_router
 from app.routes.panel import router as panel_router
+from app.routes.publico import router as publico_router
 from app.routes.rbac import permisos_router, roles_router
 from app.routes.usuarios import router as usuarios_router
 from app.services.seed import seed
@@ -48,6 +49,7 @@ app.include_router(productos_router, prefix="/api")
 app.include_router(servicios_router, prefix="/api")
 app.include_router(clientes_router, prefix="/api")
 app.include_router(panel_router, prefix="/api")
+app.include_router(publico_router, prefix="/api")
 
 
 @app.get("/")
